@@ -2,7 +2,7 @@
 
 **SQL + Python analysis to diagnose and fix low voucher conversion for a designated-driver service** — customer segment targeting, expiry duration, discount value, push timing, and province-level allocation.
 
-> ⚠️ **Toàn bộ dữ liệu trong repo này là dữ liệu GIẢ LẬP (synthetic)**, sinh ngẫu nhiên bằng `scripts/generate_data.py` (có seed cố định để tái lập được). Dữ liệu **không** đến từ, và không đại diện cho, bất kỳ công ty hay hệ thống thực tế nào. Bối cảnh nghiệp vụ (dịch vụ lái xe hộ / designated driver) được chọn vì gần với lĩnh vực Marketing Data Analytics mà tác giả đang theo đuổi.
+**Toàn bộ dữ liệu trong repo này là dữ liệu GIẢ LẬP (synthetic)**, sinh ngẫu nhiên bằng `scripts/generate_data.py` (có seed cố định để tái lập được). Dữ liệu **không** đến từ, và không đại diện cho, bất kỳ công ty hay hệ thống thực tế nào. Bối cảnh nghiệp vụ (dịch vụ lái xe hộ / designated driver) được chọn vì gần với lĩnh vực Marketing Data Analytics mà tác giả đang theo đuổi.
 
 ## Tác giả
 
