@@ -2,7 +2,7 @@
 
 **SQL + Python analysis to diagnose and fix low voucher conversion for a designated-driver service** — customer segment targeting, expiry duration, discount value, push timing, and province-level allocation.
 
-**Toàn bộ dữ liệu trong repo này là dữ liệu GIẢ LẬP (synthetic)**, sinh ngẫu nhiên bằng `scripts/generate_data.py` (có seed cố định để tái lập được). Dữ liệu **không** đến từ, và không đại diện cho, bất kỳ công ty hay hệ thống thực tế nào. Bối cảnh nghiệp vụ (dịch vụ lái xe hộ / designated driver) được chọn vì gần với lĩnh vực Marketing Data Analytics mà tác giả đang theo đuổi.
+**Toàn bộ dữ liệu trong repo này là dữ liệu GIẢ LẬP (synthetic)**, sinh ngẫu nhiên bằng `scripts/generate_data.py` (có seed cố định để tái lập được). Dữ liệu **không** đến từ, và không đại diện cho, bất kỳ công ty hay hệ thống thực tế nào. Bối cảnh nghiệp vụ (dịch vụ lái xe hộ/designated driver) được chọn vì gần với lĩnh vực Marketing Data Analytics mà tác giả đang theo đuổi.
 
 ## Tác giả
 
@@ -10,7 +10,7 @@
 
 ## Bài toán
 
-Bộ phận Marketing của một dịch vụ lái xe hộ đang push voucher **rộng rãi, đồng đều** cho toàn bộ khách hàng — không phân biệt segment, thời hạn/giá trị voucher ngẫu nhiên, khung giờ push không cân nhắc nhu cầu thực tế, phân bổ theo tỉnh thành không xét hiệu quả. Kết quả: **số lượng voucher phát ra lớn nhưng tỷ lệ chuyển đổi (redemption rate) không cao (~17%)**.
+Bộ phận Marketing của một dịch vụ lái xe hộ đang push voucher **rộng rãi, đồng đều** cho toàn bộ khách hàng, không phân biệt segment, thời hạn/giá trị voucher ngẫu nhiên, khung giờ push không cân nhắc nhu cầu thực tế, phân bổ theo tỉnh thành không xét hiệu quả. Kết quả: **số lượng voucher phát ra lớn nhưng tỷ lệ chuyển đổi (redemption rate) không cao (~17%)**.
 
 Project phân tích 5 chiều để trả lời: **nên set up lại tệp khách hàng nhận, thời hạn, giá trị voucher, khung giờ và tỉnh thành push như thế nào để tăng chuyển đổi?**
 
@@ -19,7 +19,7 @@ Project phân tích 5 chiều để trả lời: **nên set up lại tệp khác
 Trên bộ dữ liệu giả lập (12,000 khách hàng, 60,000 voucher đã push trong năm 2025, redemption rate tổng thể 17.0%):
 
 - **Segment**: `Active` chuyển đổi 29.7% — gấp **6.5 lần** `Lapsed` (4.6%). `Lapsed` vẫn đang nhận ~1/4 tổng số voucher dù gần như không chuyển đổi.
-- **Thời hạn voucher**: đường cong hình chuông, đỉnh ở **7 ngày** (23.7%) — quá ngắn (2 ngày: 10.5%) hoặc quá dài (21 ngày: 12.1%) đều kém.
+- **Thời hạn voucher**: đường cong hình chuông, đỉnh ở **7 ngày** (23.7%) - quá ngắn (2 ngày: 10.5%) hoặc quá dài (21 ngày: 12.1%) đều kém.
 - **Giá trị giảm giá**: hiệu quả biên từ 30% → 50% chỉ +0.6 điểm % — gần bão hòa; **30%** là điểm cân bằng hợp lý.
 - **Khung giờ push**: push đúng khung giờ nhu cầu thực tế (17h-23h) đạt 25.2%, **gần gấp đôi** so với push ban ngày (12.9%) — dù ban ngày lại đang là khung giờ được push **nhiều nhất** (~50% tổng số voucher). Đây là phát hiện có tác động lớn nhất.
 - **Tỉnh thành**: TP.HCM (18.2%) và Hà Nội (17.7%) chuyển đổi tốt hơn Cần Thơ (12.4%) khá rõ.
