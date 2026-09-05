@@ -1,12 +1,9 @@
 # Voucher / Promotion Conversion Optimization (Portfolio Project)
 
-**SQL + Python analysis to diagnose and fix low voucher conversion for a designated-driver service** — customer segment targeting, expiry duration, discount value, push timing, and province-level allocation.
+**Phân tích bằng SQL + Python để xác định nguyên nhân và cải thiện tỷ lệ chuyển đổi voucher cho dịch vụ lái xe hộ,** tập trung vào phân khúc khách hàng mục tiêu, thời hạn voucher, giá trị ưu đãi, thời điểm gửi push notification và phân bổ theo từng tỉnh/thành.
 
 **Toàn bộ dữ liệu trong repo này là dữ liệu GIẢ LẬP (synthetic)**, sinh ngẫu nhiên bằng `scripts/generate_data.py` (có seed cố định để tái lập được). Dữ liệu **không** đến từ, và không đại diện cho, bất kỳ công ty hay hệ thống thực tế nào. Bối cảnh nghiệp vụ (dịch vụ lái xe hộ/designated driver) được chọn vì gần với lĩnh vực Marketing Data Analytics mà tác giả đang theo đuổi.
 
-## Tác giả
-
-**Trần Thị Cẩm Loan** — Marketing Data Analyst · [LinkedIn](https://www.linkedin.com/in/cloan02/)
 
 ## Bài toán
 
